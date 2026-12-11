@@ -33,12 +33,13 @@ shark trading cards for kids aged 7–12, where every stat on every card is real
 - About 23% of attacks with a known outcome were fatal.
 - The Great White has the most attacks (726), but the Tiger Shark has the highest fatal rate of the named sharks (27.8%).
 - Blacktip (135 attacks) and Nurse (73) have no recorded deaths.
-- Surfing and swimming have the most incidents, but swimming is far more often fatal (38.7% vs 6.2%).
+- Surfboard sports and swimming account for the highest number of recorded incidents, and swimming is associated with higher fatality rates among recorded incidents.
 - Provoked attacks are mostly linked to fishing and rarely fatal.
+- Unprovoked encounters are associated with higher proportions of lower-body and torso injuries and fatal outcomes.
 - Unknown species has the highest fatal rate (32.4%), but most of those records are old. From 2001 onwards it's about 10%.
 
 ## From data to cards
-Michael made 7 cards: Great White, Tiger, Bull, Oceanic Whitetip, Blacktip, Nurse and The Phantom (the unidentified sharks).
+We made 7 cards: Great White, Tiger, Bull, Oceanic Whitetip, Blacktip, Nurse and The Phantom (the unidentified sharks).
 Each card has five stats, all calculated in the notebook ("Card stats" section):
 - **Recorded attacks:** count per species
 - **Fatal rate:** % fatal, from attacks with a known outcome
@@ -64,7 +65,7 @@ Our data has 14 named species, so 8 more cards are ready for future packs.
 ## Files
 - `team_c_sharks_combined.ipynb`: full cleaning, findings and card stats
 - `Shark_atacks_file.xls`: original data
-- `Shark_Stats_Shark_Trading_Cards.pdf`: our presentation
+- `https://docs.google.com/presentation/d/12IXJ6DCNAS-hzvMaQaLOsN-8oG5SYSoX27701dVyScQ/edit?usp=sharing`: our presentation
 - `cards/`: the 7 trading cards (fronts and backs) and the collect-them-all teaser
 
 ## How to run
